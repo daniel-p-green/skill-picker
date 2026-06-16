@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Picker"
+  short_description: "Route tasks to the right skills"
+  default_prompt: "Use $skill-picker to recommend a right-sized stack of installed skills for this task and explain how to combine them."
