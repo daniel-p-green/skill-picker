@@ -18,9 +18,11 @@ It is not an automatic dispatcher. It does not silently run every recommended sk
 
 ## Install
 
-Clone this repo, then run:
+Clone this repo, then run the installer:
 
 ```bash
+git clone https://github.com/daniel-p-green/skill-picker.git
+cd skill-picker
 ./scripts/install-skill.sh
 ```
 
